@@ -1,0 +1,38 @@
+# Arduino and ESP32
+*.elf
+*.hex
+*.bin
+*.map
+build/
+.cache/
+
+# Python and Machine Learning
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Web dashboard
+node_modules/
+dist/
+build/
+
+# Environment and private settings
+.env
+.env.*
+!.env.example
+
+# Editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
